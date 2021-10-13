@@ -16,4 +16,30 @@ _Source -_ [Wikipédia](https://fr.wikipedia.org/wiki/S%C3%A9rie_harmonique#:~:t
 
 Now let's start coding ! 💻 
 
-##- Start coding :
+## - Start coding :
+
+To start, we will import all the necessary libraries!
+
+![All librairies](https://i.ibb.co/8zNTwBn/01.png)
+
+## - Second step :
+
+We will start by initializing the variables.
+
+![variables](https://i.ibb.co/HK5NcsK/02.png)
+
+ ⚠️** Its very important to storage the result in the "float variables" because the values is never whole number.  **⚠️
+
+
+## - Last step :
+
+![last step](<a href="https://imgbb.com/"><img src="https://i.ibb.co/BBnFV8r/03.png" alt="03" border="0"></a>)
+
+For the last step we will use two types of loop.
+* Do
+* for
+
+Do = Loop conditions are at the end
+For = Loop conditions are at the start
+
+Enjoy ❤️ !!
